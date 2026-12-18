@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Harrow Field | Wedding &amp; event venue in Parkville, MO</title>
+<meta name="description" content="Explore the orchard lawn and limestone barn just outside Kansas City. Pick a wedding date for availability and pricing in this fictional venue design sample.">
+<meta name="theme-color" content="#f5dfdf">
+<link rel="icon" href="assets/mark.svg?v=20261223">
+<link rel="preload" href="assets/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css?v=20261223">
+<script>
+// Hold the first pose while the deferred scripts and landscape load.
+const requestedOpening=new URLSearchParams(location.search).get('opening');
+if (!['fog','lights'].includes(requestedOpening)) {
+  document.documentElement.classList.add('closeup');
+} else if (!matchMedia('(prefers-reduced-motion: reduce)').matches &&
+    requestedOpening !== 'lights') {
+  document.documentElement.classList.add('frosting');
+  addEventListener('load',()=>document.documentElement.classList.remove('frosting'),{once:true});
+}
+</script>
+<noscript><style>
+  #dates>.calendar,#dates>.estimate,#request,#menu,.nudge,#inquiry .textlink{display:none}
+  #dates noscript{display:block;grid-column:1/-1;text-align:center;padding:30px 12px}
+  #dates table{width:100%;max-width:500px;margin:16px auto}
+  #dates th{font-size:13px}
+  #dates td{padding-block:5px}
+</style></noscript>
+<script defer src="assets/gsap.min.js"></script>
+<script defer src="assets/ScrollTrigger.min.js"></script>
+<script defer src="assets/lenis.min.js"></script>
+<script defer src="site.js?v=20261223"></script>
+</head>
+<body id="top">
+<a class="skip" href="#dates">Skip to availability</a>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4m8-4v4M3 10h18M8 14h1m3 0h1m3 0h1m-9 3h1m3 0h1"/></symbol>
+  <symbol id="people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 20a7 7 0 0 1 14 0M16 4a4 4 0 0 1 0 8m2 2q4 1 4 6"/></symbol>
+  <symbol id="barn" viewBox="0 0 24 24"><path d="M1 11 5 6l7-4 7 4 4 5M3 9v12h18V9M8 21v-9h8v9m-8-9 8 9m0-9-8 9m3-14h2v2h-2z"/></symbol>
+  <symbol id="flower" viewBox="0 0 90 100">
+    <path d="M32 99Q61 65 39 33M46 74Q57 52 74 42M44 82Q31 64 15 61M47 65Q43 50 26 46"/>
+    <path d="M16 61Q17 73 35 74Q27 62 16 61ZM50 68Q76 60 77 46Q54 52 50 68ZM28 47Q12 46 5 33Q20 32 28 47ZM46 83Q65 65 77 72Q62 85 46 83Z" fill="currentColor"/>
+    <path d="M39 32C12 33 15 10 36 21C21 0 48 -4 43 19C52 0 72 20 48 26C72 32 57 49 43 32C41 55 19 44 39 32ZM67 49Q58 27 78 23Q91 35 67 49Z"/>
+    <circle cx="41" cy="27" r="4" fill="currentColor"/>
+  </symbol>
+</svg>
+<main>
+  <template id="door-scene">
+    <img class="facade" src="assets/doors-barn.webp?v=20261223" alt="" fetchpriority="high">
+    <img class="pool" src="assets/doors-light.webp?v=20261223" alt="">
+    <svg class="eaves" preserveAspectRatio="none" viewBox="0 -250 2000 1500" aria-hidden="true">
+      <g class="wires"></g>
+    </svg>
+    <div class="leaves">
+      <div class="leaf"><img src="assets/doors-left.webp?v=20261223" alt="" fetchpriority="high"></div>
+      <div class="leaf"><img src="assets/doors-right.webp?v=20261223" alt="" fetchpriority="high"></div>
+    </div>
+  </template>
+  <div class="arrival">
+    <div class="hero">
+      <div class="scene" role="img" aria-label="String lights lead through the orchard to the open limestone barn at sunset">
+        <div class="hills plane"><img loading="lazy" src="assets/summer-hills.webp?v=20261223" alt="" fetchpriority="high"></div>
+        <div class="orchard plane">
+          <img loading="lazy" src="assets/summer-orchard.webp?v=20261223" alt="" fetchpriority="high">
+          <svg class="evening" preserveAspectRatio="none" viewBox="0 0 1600 600" aria-hidden="true">
+            <defs>
+              <linearGradient id="lamplight" x2="0" y2="1">
+                <stop stop-color="#fff4bc"/><stop offset="1" stop-color="#ffc677" stop-opacity="0"/>
+              </linearGradient>
+              <g id="planks">
+                <path d="M0 0L31 -1L32 61L1 60Z" fill="#774a40" stroke="#40343a" stroke-width="2"/>
+                <path d="M7 1L8 58M15 0L16 59M24 0L23 59" stroke="#4d3536" stroke-width="1.6"/>
+                <path d="M3 5L29 4M4 56L28 55M5 54L27 7" stroke="#ab7151" stroke-width="3"/>
+                <path d="M28 28L28 35" stroke="#f8c881" stroke-width="2"/>
+              </g>
+            </defs>
+            <path class="spill" d="M902 484L961 485L991 543L761 534Z" fill="url(#lamplight)"/>
+            <g transform="translate(901 424)"><g class="door left"><use href="#planks"/></g></g>
+            <g transform="translate(963 425) scale(-1 1)"><g class="door right"><use href="#planks"/></g></g>
+            <g class="wires"></g>
+          </svg>
+        </div>
+        <div class="grass plane"><img loading="lazy" src="assets/summer-grass.webp?v=20261223" alt=""></div>
+        <div class="twilight"></div>
+      </div>
+      <div class="mast">
+        <h1>Harrow Field</h1>
+        <p>Orchard weddings in Parkville, Missouri</p>
+      </div>
+      <p class="nudge">Scroll to find your date</p>
+    </div>
+  </div>
+  <div class="booking">
+    <header>
+      <a href="#top" class="logo" aria-label="Harrow Field home"><img src="assets/mark.svg?v=20261223" alt="" width="54" height="54"></a>
+      <nav id="links" aria-label="Main">
+        <a href="#dates">Availability</a>
+        <a href="#venue">The venue</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#timeline">Wedding day</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#inquiry" class="button small">Inquire</a>
+      <button id="menu" aria-expanded="false" aria-controls="links" aria-label="Menu"><span></span><span></span></button>
+    </header>
+    <section id="dates" tabindex="-1" aria-label="Check date availability">
+      <div class="calendar">
+        <div class="toolbar">
+          <div class="months">
+            <button id="prev" aria-label="Previous month"><svg aria-hidden="true"><use href="#chev"/></svg></button>
+            <h2 id="month" aria-live="polite"></h2>
+            <button id="next" aria-label="Next month"><svg aria-hidden="true"><use href="#chev"/></svg></button>
+          </div>
+          <button id="saturdays"><svg aria-hidden="true"><use href="#cal"/></svg>Show me open Saturdays</button>
+        </div>
+        <div class="week" aria-hidden="true"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+        <div class="days" role="group" aria-labelledby="month"></div>
+        <div class="legend"><span>Available</span><span>7-day hold</span><span>Booked</span></div>
+      </div>
+      <div id="date-bar" hidden>
+        <div><span id="bar-status"></span><b id="bar-date"></b></div>
+        <div><span id="bar-label"></span><b id="bar-total"></b></div>
+        <a class="button" href="#inquiry">Inquire</a>
+      </div>
+      <div class="estimate">
+        <div class="row"><h2 id="selected"></h2><span id="status"></span></div>
+        <div class="space"><svg aria-hidden="true"><use href="#barn"/></svg><span id="space"></span></div>
+        <div class="guest">
+          <label class="row" for="guests"><span><svg aria-hidden="true"><use href="#people"/></svg>Guests</span><b id="count">120</b></label>
+          <input type="range" id="guests" min="50" max="250" value="120">
+          <div class="row ends" aria-hidden="true"><span>50</span><span>250</span></div>
+        </div>
+        <div id="cost">
+          <div class="row rate"><span id="base-label"></span><span id="base"></span></div>
+          <div class="row rate" id="change"><span></span><span></span></div>
+          <div class="row total"><span>Estimated total</span><strong id="total"></strong></div>
+        </div>
+        <div id="alternatives" hidden>
+          <p id="explain"></p>
+          <div id="suggestions"></div>
+        </div>
+        <a class="button" id="ask" href="#inquiry">Inquire about this date</a>
+        <details id="included"><summary>What’s included?</summary><p>Tables, chairs, both getting-ready rooms, 12 hours of access, an on-site coordinator and parking for 120 cars.</p></details>
+        <div class="visually-hidden" role="status" id="announce"></div>
+      </div>
+      <noscript>
+        <h2>June 2027</h2>
+        <table aria-label="Sample calendar for June 2027">
+          <thead><tr><th>Sun</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th></tr></thead>
+          <tbody>
+            <tr><td></td><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr>
+            <tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr>
+            <tr><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td></tr>
+            <tr><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td><td>26</td></tr>
+            <tr><td>27</td><td>28</td><td>29</td><td>30</td><td></td><td></td><td></td></tr>
+          </tbody>
+        </table>
+        <p>Sample month. Turn on JavaScript to check availability and price your date.</p>
+        <a class="textlink" href="#pricing">See venue pricing</a>
+      </noscript>
+    </section>
+  </div>
+
+  <section class="spread" id="venue">
+    <div>
+      <svg class="flower" aria-hidden="true"><use href="#flower"/></svg>
+      <h2>The venue</h2>
+      <p>Just outside Kansas City, a path through the orchard leads to our restored 1920s limestone barn.</p>
+    </div>
+    <div>
+      <dl class="spaces">
+        <div><dt>Limestone barn</dt><dd>180 seated, year-round</dd></div>
+        <div><dt>Orchard lawn</dt><dd>250 seated, April–November</dd></div>
+        <div><dt>Bridal suite</dt><dd>Up to 12 people</dd></div>
+        <div><dt>Groom’s room</dt><dd>Up to 8 people</dd></div>
+      </dl>
+      <p>Every booking includes both getting-ready rooms, tables and chairs, 12 hours on the property, an on-site coordinator and parking for 120 cars.</p>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="spread">
+      <div>
+        <h2>Venue pricing</h2>
+        <p>These example prices cover the space for the day. You arrange food, drinks and flowers separately.</p>
+        <a class="textlink" href="#dates">Price your date</a>
+      </div>
+      <div>
+        <dl class="rates">
+          <div><dt>Peak Saturday <small>May, June, September and October</small></dt><dd>$9,800</dd></div>
+          <div><dt>Other Saturdays</dt><dd>$7,200</dd></div>
+          <div><dt>Friday or Sunday</dt><dd>$5,900</dd></div>
+          <div><dt>Monday through Thursday</dt><dd>$3,800</dd></div>
+        </dl>
+        <p>From November through March, barn-only weddings cost 30% less. For 181–250 guests, we set up a tent on the lawn from April through November. Add $2,400 to the full day rate.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" class="spread">
+    <div>
+      <h2>A wedding day</h2>
+      <p>Here’s one way to spend a June Saturday, from getting ready to packing up.</p>
+    </div>
+    <ol>
+      <li><time>11:00 am</time>Get ready while your vendors set up.</li>
+      <li><time>2:30 pm</time>Meet in the orchard for portraits.</li>
+      <li><time>4:30 pm</time>Exchange vows on the lawn.</li>
+      <li><time>5:00 pm</time>Serve drinks under the trees.</li>
+      <li><time>6:00 pm</time>Sit down to dinner in the barn.</li>
+      <li><time>7:30 pm</time>Share your first dance.</li>
+      <li><time>10:00 pm</time>Say goodnight and start cleanup.</li>
+      <li><time>11:00 pm</time>Finish loading out.</li>
+    </ol>
+  </section>
+  <section id="faq" class="spread">
+    <h2>Questions</h2>
+    <div>
+      <details><summary>Can we bring our own caterer?</summary><p>Yes. Choose a licensed, insured caterer and share their contact information so we can arrange kitchen access and deliveries.</p></details>
+      <details><summary>What if it rains?</summary><p>We can move the ceremony into the barn for up to 180 guests. For larger weddings, we plan the ceremony and dinner under the lawn tent. Your coordinator will review weather contingencies with you before the day.</p></details>
+      <details><summary>How much is the deposit?</summary><p>A signed agreement and a 25% deposit reserve your date. The deposit counts toward your total. The balance is due 30 days before the wedding.</p></details>
+      <details><summary>What does a hold mean?</summary><p>Another couple has seven days to decide. You can ask to join the waitlist. If they release the date, we’ll contact you.</p></details>
+    </div>
+  </section>
+
+  <section id="inquiry" tabindex="-1">
+    <div class="spread">
+      <div>
+        <h2>Tell us your plans</h2>
+        <div id="recap"></div>
+        <noscript><a href="mailto:hello@harrowfield.example">hello@harrowfield.example</a></noscript>
+        <a class="textlink" href="#dates">Change date or guest count</a>
+      </div>
+      <form id="request" method="dialog">
+        <label>Your names<input name="names" required autocomplete="name" maxlength="120" pattern=".*\S.*"></label>
+        <label>Email<input name="email" type="email" required autocomplete="email" maxlength="160"></label>
+        <label>Phone<input name="phone" type="tel" required autocomplete="tel" maxlength="32" pattern=".*[0-9].*"></label>
+        <label>Notes (optional)<textarea name="notes" rows="3" maxlength="700"></textarea></label>
+        <p>Design sample only. Nothing will be sent or reserved.</p>
+        <button class="button" type="submit">Preview inquiry</button>
+      </form>
+      <div id="confirmation" hidden>
+        <h3 tabindex="-1">Your inquiry is ready</h3>
+        <p>This is a sample confirmation. Nothing was sent and no date was reserved.</p>
+        <dl id="answers"></dl>
+        <a class="button" id="mail" href="mailto:hello@harrowfield.example">Open email draft</a>
+        <button class="textlink" id="edit">Edit inquiry</button>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <a href="#top">Harrow Field</a>
+  <address>4410 Old Ridge Rd, Parkville, MO<br><a href="tel:+18165550187">(816) 555-0187</a><br><a href="mailto:hello@harrowfield.example">hello@harrowfield.example</a></address>
+  <p>Design sample. Harrow Field is fictional. Prices are example figures.</p>
+</footer>
+</body>
+</html>
